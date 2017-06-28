@@ -7,5 +7,5 @@ On click Share, open dialog:
   - Disclaimer: by using this service you agree to our Term of Service
 On click Set Pickup Code, open dialog:
   - Files can be picked up by going to dropmeafile.com/pickup
-  - Note: the security of your files depends on the strength of your code, which can be any length and contain any character.
+  - Note: the security of your files depends on the strength of your code, which can be any length and contain any character.  Be creative!
   - [txtName] [txtCode] [btnAdd]
